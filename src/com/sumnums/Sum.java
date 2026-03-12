@@ -1,4 +1,4 @@
-package sumnums;
+package com.sumnums;
 
 public class Sum {
 	public static void main(String[] args) {
